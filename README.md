@@ -1,14 +1,15 @@
 <!-- Improved compatibility of back to top link: See: https://github.com/othneildrew/Best-README-Template/pull/73 -->
+
 <a id="readme-top"></a>
 
 <!-- PROJECT SHIELDS -->
+
 [![Contributors][contributors-shield]][contributors-url]
 [![Forks][forks-shield]][forks-url]
 [![Stargazers][stars-shield]][stars-url]
 [![Issues][issues-shield]][issues-url]
 [![License][license-shield]][license-url]
 [![Verify](https://github.com/Rhytam23/eviq-ai/actions/workflows/verify.yml/badge.svg)](https://github.com/Rhytam23/eviq-ai/actions/workflows/verify.yml)
-
 
 <!-- PROJECT LOGO -->
 <br />
@@ -26,7 +27,6 @@
     <a href="https://github.com/Rhytam23/eviq-ai/issues/new?labels=enhancement">Request Feature</a>
   </p>
 </div>
-
 
 <!-- TABLE OF CONTENTS -->
 <details>
@@ -47,8 +47,8 @@
   </ol>
 </details>
 
-
 <!-- ABOUT THE PROJECT -->
+
 ## About The Project
 
 **Know the charger works before you drive there.**
@@ -62,7 +62,6 @@ The long-term business is selling that reliability data as an API to routing app
 The API is **planned, not built**.
 
 ### What is built today
-
 
 | Capability                                                                                                                                                                               | Status                                                                       |
 | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------- |
@@ -86,7 +85,6 @@ Nothing in the app is fabricated: where a value is not published by the source, 
 
 ### How a status is computed
 
-
 The newest report decides while it is fresh, otherwise operator data speaks, otherwise we say unverified.
 Windows live in [`lib/reliability.ts`](lib/reliability.ts).
 
@@ -100,7 +98,6 @@ Windows live in [`lib/reliability.ts`](lib/reliability.ts).
 Reports older than 72 hours are ignored.
 
 ### Project structure
-
 
 ```
 app/            routes: /, /map, /how-it-works, /developers, /privacy, /s/[id], /qr/[id], /admin/metrics,
@@ -118,7 +115,6 @@ More detail in [ARCHITECTURE.md](ARCHITECTURE.md). Contributor and agent rules i
 
 ### Data sources and licences
 
-
 - [Open Charge Map](https://openchargemap.org) (CC BY 4.0), used when `OCM_API_KEY` is set.
 - [OpenStreetMap](https://www.openstreetmap.org/copyright) contributors (ODbL), via Overpass; city search via Nominatim.
 - Map tiles: CARTO Positron, © CARTO, © OpenStreetMap contributors.
@@ -128,25 +124,23 @@ Read the terms of each source before building a commercial product on derived da
 
 <p align="right">(<a href="#readme-top">back to top</a>)</p>
 
-
 ### Built With
 
-* [![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)](https://nextjs.org/)
-* [![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=white)](https://react.dev/)
-* [![Vite](https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white)](https://vitejs.dev/)
-* [![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)](https://www.typescriptlang.org/)
-* [![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)](https://tailwindcss.com/)
-* [![Playwright](https://img.shields.io/badge/Playwright-2EAD33?style=for-the-badge&logo=playwright&logoColor=white)](https://playwright.dev/)
-* [![Vitest](https://img.shields.io/badge/Vitest-6E9F18?style=for-the-badge&logo=vitest&logoColor=white)](https://vitest.dev/)
+- [![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)](https://nextjs.org/)
+- [![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=white)](https://react.dev/)
+- [![Vite](https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white)](https://vitejs.dev/)
+- [![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)](https://www.typescriptlang.org/)
+- [![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)](https://tailwindcss.com/)
+- [![Playwright](https://img.shields.io/badge/Playwright-2EAD33?style=for-the-badge&logo=playwright&logoColor=white)](https://playwright.dev/)
+- [![Vitest](https://img.shields.io/badge/Vitest-6E9F18?style=for-the-badge&logo=vitest&logoColor=white)](https://vitest.dev/)
 
 <p align="right">(<a href="#readme-top">back to top</a>)</p>
 
-
 <!-- GETTING STARTED -->
+
 ## Getting Started
 
 ### Quick start
-
 
 Requires Node.js 20.9 or newer (22 recommended). `next build` downloads Google Fonts, so the build needs network access.
 
@@ -162,12 +156,11 @@ To use Open Charge Map and persistent reports, see [`env/README.md`](env/README.
 
 <p align="right">(<a href="#readme-top">back to top</a>)</p>
 
-
 <!-- USAGE EXAMPLES -->
+
 ## Usage
 
 ### Commands
-
 
 ```bash
 npm run lint
@@ -182,16 +175,16 @@ CI runs the same checks on every push and pull request.
 
 <p align="right">(<a href="#readme-top">back to top</a>)</p>
 
-
 <!-- ROADMAP -->
+
 ## Roadmap
 
 See the [open issues](https://github.com/Rhytam23/eviq-ai/issues) for a full list of proposed features (and known issues).
 
 <p align="right">(<a href="#readme-top">back to top</a>)</p>
 
-
 <!-- CONTRIBUTING -->
+
 ## Contributing
 
 Contributions are what make the open source community such an amazing place to learn, inspire, and create. Any contributions you make are **greatly appreciated**.
@@ -207,19 +200,17 @@ Don't forget to give the project a star! Thanks again!
 
 <p align="right">(<a href="#readme-top">back to top</a>)</p>
 
-
 <!-- LICENSE -->
-## License
 
+## License
 
 MIT, see [LICENSE](LICENSE). Contributions: see [CONTRIBUTING.md](CONTRIBUTING.md).
 
 <p align="right">(<a href="#readme-top">back to top</a>)</p>
 
-
 <!-- CONTACT -->
-## Contact
 
+## Contact
 
 Pilots, partnerships, API design partners: [founders@eviq.ai](mailto:founders@eviq.ai).
 
@@ -227,8 +218,8 @@ Project Link: [https://github.com/Rhytam23/eviq-ai](https://github.com/Rhytam23/
 
 <p align="right">(<a href="#readme-top">back to top</a>)</p>
 
-
 <!-- MARKDOWN LINKS & IMAGES -->
+
 [contributors-shield]: https://img.shields.io/github/contributors/Rhytam23/eviq-ai.svg?style=for-the-badge
 [contributors-url]: https://github.com/Rhytam23/eviq-ai/graphs/contributors
 [forks-shield]: https://img.shields.io/github/forks/Rhytam23/eviq-ai.svg?style=for-the-badge
